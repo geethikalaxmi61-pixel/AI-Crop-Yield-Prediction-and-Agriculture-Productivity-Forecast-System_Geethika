@@ -1,0 +1,23 @@
+# Core web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+
+# MongoDB
+motor==3.6.0
+pymongo==4.9.2
+
+# Validation
+pydantic==2.9.2
+pydantic-settings==2.4.0
+python-dotenv==1.0.1
+
+# Data handling
+pandas==2.2.3
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==3.2.2
+
+# File uploads
+python-multipart==0.0.9
